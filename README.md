@@ -22,10 +22,12 @@ else:
     print("ODD")
 ```
 ## Output
-<img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/8b860266-ebdc-4b3f-84c2-b0b52b1333be" />
-<img width="276" height="173" alt="image" src="https://github.com/user-attachments/assets/4303552e-c3e9-4cc2-8b00-ef8fb1a0fad6" />
+<img width="1911" height="698" alt="image" src="https://github.com/user-attachments/assets/d865d3a8-b1b3-47ea-92c9-a810bf341d09" />
+<img width="1836" height="680" alt="image" src="https://github.com/user-attachments/assets/ab2650a1-7ef6-4999-abd9-b98986bbdf1f" />
 
-## Result
+
+
+# Result
 Successfully wrote a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
 
 
