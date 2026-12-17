@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+## KEERTHANA S(26012359)
 
 # 1. Conditional Statements in Python: Even or Odd Checker
 
@@ -58,7 +58,7 @@ print("c:",c)
 print("d:",d)
 ```
 ## Output
-<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+<img width="1830" height="660" alt="image" src="https://github.com/user-attachments/assets/e8251f49-13a4-4787-bdf9-25c017252a63" />
 
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
@@ -81,7 +81,8 @@ print(x)
 print(y)
 ```
 ## Output
-<img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/32b27cd5-d615-4715-be2b-cc281b4bf945" />
+<img width="1918" height="679" alt="image" src="https://github.com/user-attachments/assets/4b6e9bea-a076-4cb5-a5c2-488acfb2ca51" />
+
 
 ## Result
 Successfully wrote a Python program that prints the characters `'T'` and `'a'` using character literals.
@@ -109,7 +110,7 @@ print(float(x.real))
 print(float(x.imag))
 ```
 ## Output
-<img width="462" height="306" alt="image" src="https://github.com/user-attachments/assets/3b99b238-0dd4-42d4-a9d2-5b1412586ebd" />
+<img width="1920" height="676" alt="image" src="https://github.com/user-attachments/assets/1374d3c7-6abe-43ff-a163-15c6da09eb8c" />
 
 ## Result
 Successfully wrote a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
@@ -131,7 +132,7 @@ men_stepped_on_the_moon=int(input())
 print(men_stepped_on_the_moon)
 ```
 ## Output
-<img width="347" height="207" alt="image" src="https://github.com/user-attachments/assets/9dbd292a-5736-4618-b270-d9bcaf652fbe" />
+<img width="1908" height="686" alt="image" src="https://github.com/user-attachments/assets/a81f8596-d5c1-48f7-9ab8-0a3acf2fac9d" />
 
 ## Result
 Successfully wrote a Python program to read a string from the user and then print it.
